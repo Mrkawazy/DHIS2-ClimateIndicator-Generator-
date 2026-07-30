@@ -1,0 +1,13 @@
+period,orgUnit,dataElementName,value
+202501,OU_001,Temperature Mean,29.3
+202501,OU_001,Temperature Maximum,34.8
+202501,OU_001,Temperature Minimum,24.4
+202501,OU_001,Relative Humidity,71.0
+202501,OU_001,Dew Point,23.2
+202501,OU_001,Rainfall,112.4
+202502,OU_001,Temperature Mean,30.1
+202502,OU_001,Temperature Maximum,35.7
+202502,OU_001,Temperature Minimum,25.1
+202502,OU_001,Relative Humidity,68.5
+202502,OU_001,Dew Point,22.8
+202502,OU_001,Rainfall,98.1

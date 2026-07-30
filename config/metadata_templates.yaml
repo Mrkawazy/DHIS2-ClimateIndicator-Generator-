@@ -1,0 +1,10 @@
+data_element:
+  valueType: NUMBER
+  aggregationType: AVERAGE
+  domainType: AGGREGATE
+  publicAccess: rw------
+  zeroIsSignificant: false
+  description_prefix: "Calculated climate indicator:"
+
+dataset_element:
+  compulsory: false

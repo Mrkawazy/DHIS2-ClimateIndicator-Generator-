@@ -1,0 +1,106 @@
+{
+  "indicators": [
+    {
+      "id": "thi_max",
+      "name": "THI_max",
+      "short_name": "THI max",
+      "description": "Temperature-Humidity Index calculated from maximum air temperature and relative humidity.",
+      "value_type": "NUMBER",
+      "aggregation_type": "AVERAGE",
+      "domain_type": "AGGREGATE",
+      "expression": "temperature_max - ((0.55 - 0.0055*relative_humidity) * (temperature_max - 14.5))",
+      "required_inputs": ["temperature_max", "relative_humidity"],
+      "depends_on": [],
+      "enabled": true,
+      "metadata": {
+        "code": "CLIM_THI_MAX",
+        "description": "Calculated THI using maximum ERA5-Land air temperature and relative humidity."
+      }
+    },
+    {
+      "id": "thi_mean",
+      "name": "THI_mean",
+      "short_name": "THI mean",
+      "description": "Temperature-Humidity Index calculated from mean air temperature and relative humidity.",
+      "value_type": "NUMBER",
+      "aggregation_type": "AVERAGE",
+      "domain_type": "AGGREGATE",
+      "expression": "temperature_mean - ((0.55 - 0.0055*relative_humidity) * (temperature_mean - 14.5))",
+      "required_inputs": ["temperature_mean", "relative_humidity"],
+      "depends_on": [],
+      "enabled": true,
+      "metadata": {
+        "code": "CLIM_THI_MEAN",
+        "description": "Calculated THI using mean ERA5-Land air temperature and relative humidity."
+      }
+    },
+    {
+      "id": "thi_min",
+      "name": "THI_min",
+      "short_name": "THI min",
+      "description": "Temperature-Humidity Index calculated from minimum air temperature and relative humidity.",
+      "value_type": "NUMBER",
+      "aggregation_type": "AVERAGE",
+      "domain_type": "AGGREGATE",
+      "expression": "temperature_min - ((0.55 - 0.0055*relative_humidity) * (temperature_min - 14.5))",
+      "required_inputs": ["temperature_min", "relative_humidity"],
+      "depends_on": [],
+      "enabled": true,
+      "metadata": {
+        "code": "CLIM_THI_MIN",
+        "description": "Calculated THI using minimum ERA5-Land air temperature and relative humidity."
+      }
+    },
+    {
+      "id": "tw_max",
+      "name": "Tw_max",
+      "short_name": "Tw max",
+      "description": "Approximate wet-bulb temperature calculated with the Stull formula using maximum air temperature and relative humidity.",
+      "value_type": "NUMBER",
+      "aggregation_type": "AVERAGE",
+      "domain_type": "AGGREGATE",
+      "expression": "temperature_max*atan(0.151977*sqrt(relative_humidity + 8.313659)) + atan(temperature_max + relative_humidity) - atan(relative_humidity - 1.676331) + 0.00391838*(relative_humidity**1.5)*atan(0.023101*relative_humidity) - 4.686035",
+      "required_inputs": ["temperature_max", "relative_humidity"],
+      "depends_on": [],
+      "enabled": true,
+      "metadata": {
+        "code": "CLIM_TW_MAX",
+        "description": "Calculated wet-bulb temperature using maximum ERA5-Land air temperature and relative humidity."
+      }
+    },
+    {
+      "id": "tw_mean",
+      "name": "Tw_mean",
+      "short_name": "Tw mean",
+      "description": "Approximate wet-bulb temperature calculated with the Stull formula using mean air temperature and relative humidity.",
+      "value_type": "NUMBER",
+      "aggregation_type": "AVERAGE",
+      "domain_type": "AGGREGATE",
+      "expression": "temperature_mean*atan(0.151977*sqrt(relative_humidity + 8.313659)) + atan(temperature_mean + relative_humidity) - atan(relative_humidity - 1.676331) + 0.00391838*(relative_humidity**1.5)*atan(0.023101*relative_humidity) - 4.686035",
+      "required_inputs": ["temperature_mean", "relative_humidity"],
+      "depends_on": [],
+      "enabled": true,
+      "metadata": {
+        "code": "CLIM_TW_MEAN",
+        "description": "Calculated wet-bulb temperature using mean ERA5-Land air temperature and relative humidity."
+      }
+    },
+    {
+      "id": "tw_min",
+      "name": "Tw_min",
+      "short_name": "Tw min",
+      "description": "Approximate wet-bulb temperature calculated with the Stull formula using minimum air temperature and relative humidity.",
+      "value_type": "NUMBER",
+      "aggregation_type": "AVERAGE",
+      "domain_type": "AGGREGATE",
+      "expression": "temperature_min*atan(0.151977*sqrt(relative_humidity + 8.313659)) + atan(temperature_min + relative_humidity) - atan(relative_humidity - 1.676331) + 0.00391838*(relative_humidity**1.5)*atan(0.023101*relative_humidity) - 4.686035",
+      "required_inputs": ["temperature_min", "relative_humidity"],
+      "depends_on": [],
+      "enabled": true,
+      "metadata": {
+        "code": "CLIM_TW_MIN",
+        "description": "Calculated wet-bulb temperature using minimum ERA5-Land air temperature and relative humidity."
+      }
+    }
+  ]
+}

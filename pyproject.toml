@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dhis2-climate-indicator-manager"
+version = "1.0.0"
+description = "Streamlit middleware for DHIS2 climate indicator calculation and upload."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [
+  { name = "GitHub Copilot" }
+]
+dependencies = [
+  "pandas>=2.2.2,<3.0.0",
+  "numpy>=1.26.4,<3.0.0",
+  "requests>=2.32.3,<3.0.0",
+  "streamlit>=1.37.1,<2.0.0",
+  "sympy>=1.13.2,<2.0.0",
+  "networkx>=3.3,<4.0.0",
+  "pydantic>=2.8.2,<3.0.0",
+  "openpyxl>=3.1.5,<4.0.0",
+  "PyYAML>=6.0.2,<7.0.0"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.2,<9.0.0",
+  "pytest-cov>=5.0.0,<6.0.0",
+  "ruff>=0.5.7,<1.0.0"
+]
+
+[project.scripts]
+dhis2-climate-indicator-manager = "dhis2_climate_indicator_manager.__main__:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"

@@ -1,0 +1,23 @@
+{
+  "supported_now": [
+    "wet_bulb_temperature",
+    "thi",
+    "heat_index",
+    "dew_point_depression"
+  ],
+  "future_ready": [
+    "wbgt",
+    "globe_temperature",
+    "spi",
+    "spei",
+    "vpd",
+    "cdd",
+    "cwd",
+    "et0",
+    "growing_degree_days",
+    "heat_wave_days",
+    "cold_days",
+    "frost_days",
+    "rainfall_anomaly"
+  ]
+}

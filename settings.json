@@ -1,0 +1,39 @@
+{
+  "application": {
+    "name": "DHIS2 Climate Indicator Manager",
+    "log_level": "INFO",
+    "database_path": "data/app.db",
+    "log_path": "logs/application.log",
+    "formula_path": "config/indicators.json",
+    "metadata_template_path": "config/metadata_templates.yaml",
+    "max_workers": 4,
+    "chunk_size": 1000,
+    "request_timeout_seconds": 60,
+    "max_retries": 3,
+    "retry_backoff_seconds": 2.0,
+    "trigger_analytics_after_upload": true,
+    "analytics_last_years": 1,
+    "export_directory": "exports"
+  },
+  "dhis2": {
+    "page_size": 200,
+    "data_value_query_org_unit_chunk_size": 50,
+    "default_category_combo_name": "default",
+    "default_category_option_combo_name": "default",
+    "default_attribute_option_combo_name": "default"
+  },
+  "variable_aliases": {
+    "temperature_mean": ["air temperature (era5-land)", "air temperature", "temperature mean", "tmean", "temp mean", "2m temperature mean"],
+    "temperature_max": ["max air temperature (era5-land)", "max air temperature", "temperature maximum", "tmax", "temp max", "2m temperature maximum"],
+    "temperature_min": ["min temperature (era5-land)", "min temperature", "temperature minimum", "tmin", "temp min", "2m temperature minimum"],
+    "relative_humidity": ["relative humidity (era5-land)", "relative humidity", "humidity", "rh"],
+    "dew_point": ["dewpoint temperature (era5-land)", "dewpoint temperature", "dew point", "dewpoint", "td"],
+    "rainfall": ["rainfall", "precipitation", "rain", "tp"],
+    "wind_speed": ["wind speed", "ws"],
+    "wind_gust": ["wind gust"],
+    "wind_direction": ["wind direction"],
+    "solar_radiation_mean": ["solar radiation mean", "sr mean"],
+    "solar_radiation_maximum": ["solar radiation maximum", "sr max"],
+    "solar_radiation_minimum": ["solar radiation minimum", "sr min"]
+  }
+}
